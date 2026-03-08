@@ -1,0 +1,47 @@
+1. Ximena Díaz Seguel
+
+Email: ximena@colegio.com
+
+Contraseña: 12345678
+
+Rol: admin_profesor
+------------------------------------------
+ 2. Natalia Alvial Díaz
+
+Email: naty@colegio.com
+
+Contraseña: 12345678
+
+Rol: profesor
+---------------------------------------------
+ 3. Alfonso Uribe
+
+Email: alfonso@colegio.com
+
+Contraseña: 12345678
+
+Rol: profesor
+-----------------------------------------
+ 4. Alexander Guzmán
+
+Email: alexander@colegio.com
+
+Contraseña: 12345678
+
+Rol: profesor
+------------------------------------
+5. Humberto Aravena
+
+Email: humberto@colegio.com
+
+Contraseña: 12345678
+
+Rol: profesor
+---------------------------------------
+6. Antonio Peralta
+
+Email: antonio@colegio.com
+
+Contraseña: 12345678
+
+Rol: profesor
